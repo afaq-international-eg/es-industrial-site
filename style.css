@@ -71,4 +71,5 @@ a.tile{display:block;text-decoration:none;color:inherit}
 .ty{display:block;width:100%;max-width:900px;height:auto;margin:0 auto 22px;border:1px solid var(--line)}
 
 .ic{width:1.4em;height:1.4em;vertical-align:-.35em;margin-inline-end:.5em;flex:none;display:inline-block}.pc a.wa .ic{width:22px;height:22px;vertical-align:-6px}
-.type .q{display:inline-flex;flex-direction:row;align-items:center;gap:8px;flex-wrap:nowrap;white-space:nowrap}.type .q .ic{width:22px;height:22px;margin:0;vertical-align:baseline}
+html:not([lang=en]) .type .q[data-ar],html[lang=en] .type .q[data-en]{display:inline-flex;flex-direction:row;align-items:center;gap:8px;flex-wrap:nowrap;white-space:nowrap}.type .q .ic{width:22px;height:22px;margin:0;vertical-align:baseline}
+footer bdi{white-space:nowrap}
