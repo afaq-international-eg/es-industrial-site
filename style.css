@@ -66,5 +66,6 @@ a.tile{display:block;text-decoration:none;color:inherit}
 .grid>.tile{flex:0 1 250px;width:250px;border:1px solid var(--line);border-top:3px solid var(--line)}
 .grid>.tile:hover{border-top-color:var(--amber)}
 @media(max-width:640px){.grid>.tile{flex:1 1 100%;width:100%}}
-
-
+.tile .ci{display:block;width:calc(100% + 40px);max-width:none;height:auto;margin:-26px -20px 14px}
+.phead .hi{display:block;width:100%;max-width:560px;height:auto;margin:0 auto 14px;border:3px solid var(--amber)}
+.ty{display:block;width:100%;max-width:900px;height:auto;margin:0 auto 22px;border:1px solid var(--line)}
