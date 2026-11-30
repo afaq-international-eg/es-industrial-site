@@ -44,7 +44,7 @@ html[lang=en]{direction:ltr}
 .phead svg{width:84px;height:84px;stroke:var(--amber);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 .phead h1{margin:8px 0 8px;font-size:clamp(30px,5vw,48px);font-weight:900;color:#fff;text-transform:uppercase}
 .phead p{max-width:720px;margin:0 auto;font-size:19px;font-weight:700;color:#fff}
-.specs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px}.specs span{background:var(--plate);border:1px solid var(--line);border-top:3px solid var(--blue);padding:4px 14px;font-weight:800;font-size:15px;color:#fff}
+.specs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:18px}.specs>span{display:inline-block;max-width:100%;background:var(--plate);border:1px solid var(--line);border-top:3px solid var(--blue);padding:4px 14px;font-weight:800;font-size:15px;line-height:1.5;color:#fff}
 .tile .ic{width:54px;height:54px;stroke:var(--amber);fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round;margin-bottom:8px;display:block}
 a.tile{display:block;text-decoration:none;color:inherit}
 .tile .more{display:inline-block;margin-top:12px;color:#fff;font-weight:900;font-size:15px;border-bottom:2px solid var(--amber)}
@@ -67,4 +67,4 @@ a.tile{display:block;text-decoration:none;color:inherit}
 .grid>.tile:hover{border-top-color:var(--amber)}
 @media(max-width:640px){.grid>.tile{flex:1 1 100%;width:100%}}
 
-.specs span span{background:none;border:0;padding:0;font-size:inherit}
+
