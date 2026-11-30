@@ -69,3 +69,5 @@ a.tile{display:block;text-decoration:none;color:inherit}
 .tile .ci{display:block;width:calc(100% + 40px);max-width:none;height:auto;margin:-26px -20px 14px}
 .phead .hi{display:block;width:100%;max-width:560px;height:auto;margin:0 auto 14px;border:3px solid var(--amber)}
 .ty{display:block;width:100%;max-width:900px;height:auto;margin:0 auto 22px;border:1px solid var(--line)}
+
+.ic{width:1.4em;height:1.4em;vertical-align:-.35em;margin-inline-end:.5em;flex:none;display:inline-block}.pc a.wa .ic{width:22px;height:22px;vertical-align:-6px}
