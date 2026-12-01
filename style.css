@@ -138,3 +138,6 @@ body.td-on .phead,body.td-on .cta,body.td-on section>.grid,body.td-on section>.t
 
 /* fix q */
 html[lang=en] .td a.q[data-ar],html[lang=ar] .td a.q[data-en]{display:none!important}
+
+/* fix wrap */
+@media(max-width:900px){header nav.main{flex-wrap:nowrap!important}}
