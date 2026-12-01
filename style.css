@@ -73,3 +73,24 @@ a.tile{display:block;text-decoration:none;color:inherit}
 .ic{width:1.4em;height:1.4em;vertical-align:-.35em;margin-inline-end:.5em;flex:none;display:inline-block}.pc a.wa .ic{width:22px;height:22px;vertical-align:-6px}
 html:not([lang=en]) .type .q[data-ar],html[lang=en] .type .q[data-en]{display:inline-flex;flex-direction:row;align-items:center;gap:8px;flex-wrap:nowrap;white-space:nowrap}.type .q .ic{width:22px;height:22px;margin:0;vertical-align:baseline}
 footer bdi{white-space:nowrap}
+
+/* subtle motion */
+html{scroll-behavior:smooth}
+a,button,.btn,.tile,.tile .ci,.phead .hi{transition:background-color .25s ease,color .25s ease,border-color .25s ease,box-shadow .25s ease,transform .25s ease,filter .25s ease}
+.tile .ci{transition:transform .5s ease}
+@keyframes esfade{from{opacity:0}to{opacity:1}}
+@keyframes esrise{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+body{animation:esfade .4s ease both}
+@media(hover:hover){
+.grid>.tile:hover{transform:translateY(-4px);box-shadow:0 10px 24px #0007,inset 0 -4px 0 var(--amber)}
+.tile:hover .ci{transform:scale(1.05)}
+.btn:hover{transform:translateY(-2px)}
+}
+.grid>.tile:active{transform:scale(.99)}
+@supports(animation-timeline:view()){
+.grid>.tile,.stats div,.pc,section>h2,.phead,.contact-actions{animation:esrise linear backwards;animation-timeline:view();animation-range:entry 0% entry 35%}
+}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto}
+*,*::before,*::after{animation:none!important;transition:none!important}
+}
