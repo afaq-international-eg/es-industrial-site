@@ -135,3 +135,6 @@ body.td-on .phead,body.td-on .cta,body.td-on section>.grid,body.td-on section>.t
 .td .chips a:hover{border-color:var(--amber);color:var(--amber)}
 .td a.q{display:inline-flex;align-items:center;gap:8px;background:#168747;color:#fff;padding:12px 20px;text-decoration:none;font-weight:800}
 .td a.q .ic{width:22px;height:22px}
+
+/* fix q */
+html[lang=en] .td a.q[data-ar],html[lang=ar] .td a.q[data-en]{display:none!important}
