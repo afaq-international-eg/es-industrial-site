@@ -131,6 +131,7 @@
   };
 
   var curWa = NODES.start.wa;
+  var lang = (D.documentElement.getAttribute('lang')||'en').toLowerCase().indexOf('ar')===0 ? 'ar' : 'en';
 
   function t(pair){ return '<span class="akw-ar">'+pair.ar+'</span><span class="akw-en">'+pair.en+'</span>'; }
 
@@ -164,6 +165,13 @@
   +'.akwChip.wa{background:#25D366;border-color:#25D366;color:#073b1c}'
   +'.akwChip.wa:hover{background:#1eb457;color:#073b1c}'
   +'#akwFoot{border-top:1px solid #e2e5e8;background:#fff;padding:8px 14px;font-size:11.5px;color:#5a6673;text-align:center}'
+  +'#akwRoot.akw-l-ar .akw-ar{display:inline}'
+  +'#akwRoot.akw-l-ar .akw-en{display:none}'
+  +'#akwRoot.akw-l-en .akw-en{display:inline}'
+  +'#akwRoot.akw-l-en .akw-ar{display:none}'
+  +'#akwLang{background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:14px;padding:6px 11px;font:600 12px/1 inherit;cursor:pointer}'
+  +'#akwLang:hover{background:rgba(255,255,255,.3)}'
+  +'#akwHeadTools{display:flex;align-items:center;gap:8px;flex:0 0 auto}'
   +'@media(max-width:700px){#akwLaunch{right:12px;bottom:12px;padding:13px 15px}html[lang^="ar"] #akwLaunch{left:12px;right:auto}#akwPanel{right:12px;left:12px;width:auto;bottom:74px;height:70vh;max-height:calc(100vh - 100px)}html[lang^="ar"] #akwPanel{left:12px;right:12px}#akwLaunch .akw-lbl{display:none}}'
   ;
 
@@ -228,6 +236,20 @@
     addUser(CHIPS[id]||{ar:id,en:id});
     addBot(NODES[id]||NODES.start);
   }
+
+  function applyLang(){
+    root.className = 'akw-l-'+lang;
+    panel.setAttribute('dir', lang==='ar' ? 'rtl' : 'ltr');
+    langBtn.textContent = lang==='ar' ? 'EN' : 'عربي';
+  }
+  langBtn.onclick = function(){ lang = (lang==='ar' ? 'en' : 'ar'); applyLang(); };
+  try{
+    new MutationObserver(function(){
+      var l = (D.documentElement.getAttribute('lang')||'en').toLowerCase().indexOf('ar')===0 ? 'ar' : 'en';
+      if (l !== lang){ lang = l; applyLang(); }
+    }).observe(D.documentElement, {attributes:true, attributeFilter:['lang']});
+  }catch(e){}
+  applyLang();
 
   launch.onclick = function(){
     var on = panel.classList.toggle('on');
