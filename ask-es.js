@@ -197,7 +197,11 @@
   var head = el('div','',''); head.id='akwHead';
   head.innerHTML = '<div><b>'+t({ar:'اسأل المصرية',en:'Ask ES'})+'</b><small>'+t({ar:'مساعد موقع المصرية للتوريدات الصناعية',en:'ES Industrial site assistant'})+'</small></div>';
   var close = el('button','','&times;'); close.id='akwClose'; close.type='button'; close.setAttribute('aria-label','Close');
-  head.appendChild(close);
+  var langBtn = el('button','','');
+  langBtn.id = 'akwLang'; langBtn.type='button'; langBtn.setAttribute('aria-label','Language');
+  var headTools = el('div','',''); headTools.id = 'akwHeadTools';
+  headTools.appendChild(langBtn); headTools.appendChild(close);
+  head.appendChild(headTools);
   var body = el('div'); body.id='akwBody';
   var foot = el('div','',''); foot.id='akwFoot';
   foot.innerHTML = t({ar:'إجابات جاهزة من كتالوج المصرية — أي سؤال تاني ابعته على واتساب أو إيميل.',en:'Answers from the ES catalogue — anything else, send us a WhatsApp or email.'});
