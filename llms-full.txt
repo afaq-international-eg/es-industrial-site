@@ -28,9 +28,9 @@ URL: https://es-industrial.com/valves.html
 - محبس بوابة (Gate Valve): للفتح والغلق الكامل في خطوط المياه والخدمات العامة. — Full open/close isolation for water and general service lines.
 - محبس كورة (Ball Valve): غلق سريع بربع لفة، متوفر استانلس وحديد. — Quarter-turn quick shut-off, in stainless and carbon steel.
 - محبس فراشة (Butterfly Valve): خفيف وموفر للمساحة للمقاسات الكبيرة، يدوي أو بجيربوكس. — Light and compact for large sizes, lever or gear operated.
-- محبس عدم رجوع (Check Valve): يمنع رجوع السائل في خطوط الطلمبات. — Stops backflow on pump lines.
-- محبس كروي (جلوب) (Globe Valve): للتحكم في معدل التدفق وضبطه. — For regulating and throttling flow.
-- فلتر Y (Y-Strainer): يحمي الطلمبات والمحابس من الشوائب. — Protects pumps and valves from debris.
+- محبس عدم رجوع (Check Valve): يمنع رجوع السائل في خطوط المضخات. — Stops backflow on pump lines.
+- محبس جلوب (Globe Valve): للتحكم في معدل التدفق وضبطه. — For regulating and throttling flow.
+- فلتر Y (Y-Strainer): يحمي المضخات والمحابس من الشوائب. — Protects pumps and valves from debris.
 - محبس بلج (Plug Valve): غلق محكم للسوائل والغازات. — Tight shut-off for liquids and gases.
 - محبس تأمين (Safety Relief Valve): يحمي الأنظمة من زيادة الضغط. — Protects systems from over-pressure.
 
@@ -43,9 +43,9 @@ URL: https://es-industrial.com/cast-iron-valves.html
 - محبس بوابة (Gate Valve): للفتح والغلق الكامل في خطوط المياه والمطافئ والخدمات العامة. — Full open/close isolation for water, fire-fighting and general service lines.
 - محبس فراشة Wafer (Butterfly Valve (Wafer)): خفيف وسريع التشغيل للخطوط الكبيرة، يركب بين شفتين. — Light, quick-acting valve for large lines, fits between two flanges.
 - محبس فراشة Lug (Butterfly Valve (Lug)): بآذان تثبيت، يسمح بفك أحد جانبي الخط. — Lugged body, allows one side of the line to be removed.
-- محبس عدم رجوع (Swing Check Valve): يمنع رجوع السائل في خطوط الطلمبات. — Prevents backflow in pump lines.
-- محبس كروي (جلوب) (Globe Valve): للتحكم في التدفق وضبط الضغط. — For flow control and throttling.
-- مصفاة (Strainer): تحمي الطلمبات والمحابس من الشوائب. — Protects pumps and valves from debris.
+- محبس عدم رجوع (Swing Check Valve): يمنع رجوع السائل في خطوط المضخات. — Prevents backflow in pump lines.
+- محبس جلوب (Globe Valve): للتحكم في التدفق وضبط الضغط. — For flow control and throttling.
+- مصفاة (Strainer): تحمي المضخات والمحابس من الشوائب. — Protects pumps and valves from debris.
 
 ### محابس PVC و PTFE — PVC & PTFE Valves
 
@@ -53,11 +53,11 @@ URL: https://es-industrial.com/pvc-ptfe-valves.html
 
 محابس بلاستيك PVC ومبطنة بـ PTFE لخطوط الكيماويات والأحماض والمياه. — PVC and PTFE-lined valves for chemical, acid and water lines.
 
-- محبس كور PVC (PVC Ball Valve): بوصلات يونيون، مقاوم للمياه والكيماويات الخفيفة. — True union connections, for water and light chemicals.
+- محبس كورة PVC (PVC Ball Valve): بوصلات يونيون، مقاوم للمياه والكيماويات الخفيفة. — True union connections, for water and light chemicals.
 - محبس فراشة PVC (PVC Butterfly Valve): خفيف ومقاوم للتآكل لخطوط المياه والمعالجة. — Light, corrosion-resistant for water and treatment lines.
 - محبس عدم رجوع PVC (PVC Check Valve): يمنع رجوع السائل في خطوط الكيماويات الخفيفة. — Prevents backflow in light chemical lines.
 - محبس دايافرام PVC (PVC Diaphragm Valve): للتحكم في السوائل الكيماوية والمحاليل. — For controlling chemical fluids and solutions.
-- محبس كور بطانة PTFE (PTFE-Lined Ball Valve): للأحماض والكيماويات القوية، بجسم حديد وبطانة تفلون. — For acids and aggressive chemicals, iron body with PTFE lining.
+- محبس كورة بطانة PTFE (PTFE-Lined Ball Valve): للأحماض والكيماويات القوية، بجسم حديد وبطانة تفلون. — For acids and aggressive chemicals, iron body with PTFE lining.
 - محبس فراشة بطانة PTFE (PTFE-Lined Butterfly Valve): للكيماويات المسببة للتآكل في الأقطار الكبيرة. — For corrosive chemicals in larger sizes.
 
 ### محابس PTFE كاملة — Full PTFE Valves
@@ -66,11 +66,11 @@ URL: https://es-industrial.com/full-ptfe-valves.html
 
 محابس PTFE كاملة للكيماويات والأحماض شديدة التآكل. — Full PTFE valves for acids and highly corrosive chemicals.
 
-- محبس كور PTFE كامل (Full PTFE Ball Valve): جسم PTFE بالكامل للأحماض والكيماويات شديدة التآكل. — Solid PTFE body for acids and highly corrosive chemicals.
+- محبس كورة PTFE كامل (Full PTFE Ball Valve): جسم PTFE بالكامل للأحماض والكيماويات شديدة التآكل. — Solid PTFE body for acids and highly corrosive chemicals.
 - محبس فراشة PTFE كامل (Full PTFE Butterfly Valve): مقاومة كيماوية كاملة بدون أجزاء معدنية ملامسة للسائل. — Full chemical resistance with no metal in contact with the fluid.
 - محبس عدم رجوع PTFE كامل (Full PTFE Check Valve): يمنع رجوع الكيماويات الشديدة في الخطوط. — Prevents backflow of aggressive chemicals.
 - محبس دايافرام PTFE كامل (Full PTFE Diaphragm Valve): للتحكم في الكيماويات الشديدة والمحاليل النقية. — For controlling aggressive chemicals and high-purity fluids.
-- محبس كور PTFE كامل بشفة (Full PTFE Ball Valve (Flanged)): وصلات شفة للتركيب على خطوط الكيماويات. — Flanged ends for chemical process lines.
+- محبس كورة PTFE كامل بشفة (Full PTFE Ball Valve (Flanged)): وصلات شفة للتركيب على خطوط الكيماويات. — Flanged ends for chemical process lines.
 - محبس فراشة PTFE كامل Wafer (Full PTFE Butterfly Valve (Wafer)): يركب بين شفتين، خفيف وسريع التشغيل. — Fits between two flanges, light and quick-acting.
 
 ### فلانشات ووصلات استانلس — Stainless Flanges & Fittings
@@ -213,12 +213,12 @@ URL: https://es-industrial.com/bearings.html
 
 رولمان بلي وكراسي رولمان بلي بأنواع متعددة. — Bearings and pillow block bearings in multiple types.
 
-- رولمان بلي كروي (Ball Bearings): رولمان بلي بكرات كروية للأحمال الخفيفة والسرعات العالية. — Ball bearings for light loads and high speeds.
+- رولمان بلي كروي (Ball Bearings): رولمان بلي كرات للأحمال الخفيفة والسرعات العالية. — Ball bearings for light loads and high speeds.
 - رولمان بلي مخروطي (Tapered Roller Bearings): رولمان بلي مخروطي يتحمل أحمال محورية وجانبية معاً. — Tapered rollers that take radial and axial load together.
 - رولمان بلي بكرات كروية (Spherical Roller Bearings): رولمان بكرات كروية للأحمال الثقيلة وعدم الاستقامة. — Spherical rollers for heavy loads and misalignment.
 - رولمان بلي إبر (Needle Bearings): رولمان إبر نحيف للأماكن الضيقة. — Slim needle bearings for tight spaces.
 - رولمان بلي دفع (Thrust Bearings): رولمان دفع للأحمال المحورية. — Thrust bearings for axial loads.
-- كراسي رولمان بلي (Pillow Block Bearings): كراسي رولمان جاهزة بغطاء حديد للتركيب على الهياكل. — Ready-mounted bearings in a cast housing that bolts to frames.
+- كراسي رولمان بلي (Pillow Block Bearings): كراسي رولمان بمبيت حديد زهر جاهز للتركيب على الهياكل. — Ready-mounted bearings in a cast housing that bolts to frames.
 
 ### التروس والتصنيع — Gears & CNC Machining
 
