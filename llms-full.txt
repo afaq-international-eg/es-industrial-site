@@ -142,7 +142,7 @@ URL: https://es-industrial.com/sheets-stainless.html
 - لفائف استانلس (Stainless Coils): لفائف استانلس بأطوال كبيرة للتشغيل والقص. — Long stainless coils for processing and cutting.
 - شرائط استانلس (Stainless Strips): شرائط استانلس ضيقة للتصنيع والتغليف. — Narrow stainless strips for fabrication and banding.
 
-### الأبواب والمقاطع — Steel Sections
+### قطاعات الصلب — Steel Sections
 
 URL: https://es-industrial.com/box-flat-sections.html
 
